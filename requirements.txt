@@ -1,0 +1,3 @@
+setuptools>=65.0.0  # provides distutils (removed in Python 3.12+)
+selenium>=4.15.0
+undetected-chromedriver>=3.5.0
